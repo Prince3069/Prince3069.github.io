@@ -1,299 +1,409 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prince Dev Labs Limited — Building Africa's Digital Future</title>
-    <meta name="description" content="Prince Dev Labs Limited builds scalable technology products solving real problems across African markets. Products: CarPlaza, Propsure, LeadVerify Africa.">
+
+    <title>App Documentation & Support | Prince Dev Labs Limited</title>
+
+    <meta name="description" content="Official privacy policies, terms of service, account deletion instructions and support resources for applications supported by Prince Dev Labs Limited.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#101827">
+    <link rel="canonical" href="https://prince3069.github.io/">
+
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #0a0a0a;
-            color: #fff;
-        }
-
-        header {
-            background: #111;
-            padding: 20px 40px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            border-bottom: 1px solid #222;
-        }
-
-        header h1 {
-            font-size: 22px;
-            color: #f5a623;
-        }
-
-        nav a {
-            color: #ccc;
-            text-decoration: none;
-            margin-left: 20px;
-            font-size: 14px;
-        }
-
-        nav a:hover {
-            color: #f5a623;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 80px 20px;
-            background: linear-gradient(135deg, #111, #1a1a2e);
-        }
-
-        .hero h2 {
-            font-size: 38px;
-            margin-bottom: 16px;
-        }
-
-        .hero p {
-            color: #aaa;
-            font-size: 16px;
-            max-width: 600px;
-            margin: 0 auto 30px;
-        }
-
-        .btn {
-            background: #f5a623;
-            color: #000;
-            padding: 12px 30px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .products {
-            display: flex;
-            gap: 24px;
-            justify-content: center;
-            flex-wrap: wrap;
-            padding: 60px 20px;
-            background: #0f0f0f;
-        }
-
-        .card {
-            background: #1a1a1a;
-            border: 1px solid #333;
-            border-radius: 12px;
-            padding: 30px;
-            width: 280px;
-        }
-
-        .card h3 {
-            color: #f5a623;
-            margin-bottom: 10px;
-        }
-
-        .card p {
-            color: #aaa;
-            font-size: 14px;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fb;
+            color: #172033;
             line-height: 1.6;
         }
 
-        .card a.card-link {
-            display: inline-block;
-            margin-top: 14px;
-            color: #f5a623;
-            font-size: 13px;
-            text-decoration: none;
-            font-weight: bold;
+        header {
+            background: #101827;
+            padding: 20px;
+            color: #fff;
         }
 
-        .card a.card-link:hover {
-            text-decoration: underline;
+        .header-inner,
+        .container {
+            max-width: 1050px;
+            margin: auto;
         }
 
-        .badge {
-            display: inline-block;
-            margin-top: 12px;
-            padding: 4px 12px;
-            border-radius: 20px;
-            font-size: 12px;
-            font-weight: bold;
-        }
-
-        .live {
-            background: #1a3a1a;
-            color: #4caf50;
-        }
-
-        .soon {
-            background: #1a1a3a;
-            color: #5c9aff;
-        }
-
-        .legal-links {
-            text-align: center;
-            padding: 40px 20px;
-            background: #111;
-            border-top: 1px solid #222;
-        }
-
-        .legal-links h3 {
-            color: #f5a623;
-            margin-bottom: 20px;
-            font-size: 16px;
-        }
-
-        .legal-grid {
+        .header-inner {
             display: flex;
-            gap: 16px;
-            justify-content: center;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
             flex-wrap: wrap;
         }
 
-        .legal-card {
-            background: #1a1a1a;
-            border: 1px solid #333;
-            border-radius: 8px;
-            padding: 16px 24px;
-            text-decoration: none;
-            color: #ccc;
-            font-size: 13px;
-            min-width: 180px;
-            transition: border-color 0.2s;
-        }
-
-        .legal-card:hover {
-            border-color: #f5a623;
-            color: #f5a623;
-        }
-
-        .legal-card .lc-title {
-            font-weight: bold;
+        header h1 {
+            font-size: 21px;
             color: #fff;
-            margin-bottom: 4px;
         }
 
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #0a0a0a;
-            color: #555;
-            font-size: 13px;
-            border-top: 1px solid #1a1a1a;
-        }
-
-        footer a {
-            color: #f5a623;
+        header a {
+            color: #f5b942;
             text-decoration: none;
-            margin: 0 10px;
+            font-weight: bold;
         }
 
-        footer a:hover {
+        .hero {
+            background: linear-gradient(135deg, #101827, #1d3557);
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: clamp(27px, 5vw, 40px);
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 680px;
+            margin: auto;
+            color: #d4dce8;
+            font-size: 16px;
+        }
+
+        .hero-actions {
+            margin-top: 25px;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #f5b942;
+            color: #101827;
+        }
+
+        .btn-secondary {
+            border: 1px solid #8da2bf;
+            color: #fff;
+        }
+
+        main {
+            padding: 45px 20px;
+        }
+
+        .section-heading {
+            margin-bottom: 22px;
+        }
+
+        .section-heading h2 {
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+
+        .section-heading p {
+            color: #687386;
+            font-size: 14px;
+        }
+
+        .group-title {
+            font-size: 17px;
+            margin: 30px 0 14px;
+            color: #253650;
+        }
+
+        .app-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+
+        .app-card {
+            background: #fff;
+            border: 1px solid #e1e6ef;
+            border-radius: 12px;
+            padding: 23px;
+            box-shadow: 0 3px 12px rgba(20, 35, 60, 0.04);
+        }
+
+        .app-card h3 {
+            font-size: 19px;
+            margin-bottom: 7px;
+            color: #172b49;
+        }
+
+        .app-card p {
+            font-size: 13px;
+            color: #687386;
+            margin-bottom: 17px;
+        }
+
+        .ownership {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 5px 9px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            background: #edf2fa;
+            color: #35527b;
+        }
+
+        .document-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .document-links a {
+            color: #1758a5;
+            font-size: 13px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .document-links a:hover {
             text-decoration: underline;
         }
 
-        .rc {
-            color: #333;
-            font-size: 12px;
-            margin-top: 6px;
+        .support-section {
+            background: #fff;
+            border: 1px solid #e1e6ef;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 35px;
+        }
+
+        .support-section h2 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .support-section p {
+            color: #687386;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .support-section a {
+            color: #1758a5;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #101827;
+            color: #c2ccda;
+            padding: 28px 20px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        footer a {
+            color: #f5b942;
+            text-decoration: none;
+        }
+
+        footer p + p {
+            margin-top: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 48px 18px;
+            }
+
+            header {
+                text-align: center;
+            }
+
+            .header-inner {
+                justify-content: center;
+            }
         }
     </style>
 </head>
+
 <body>
 
 <header>
-    <h1>Prince Dev Labs</h1>
-    <nav>
-        <a href="carplaza-privacy.html">Privacy Policy</a>
-        <a href="carplaza-terms.html">Terms of Use</a>
-        <a href="propsure-account-deletion.html">Delete Account</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <div class="header-inner">
+        <h1>Prince Dev Labs Limited</h1>
+        <a href="https://princedevlabs.online">
+            Official Company Website →
+        </a>
+    </div>
 </header>
 
-<div class="hero">
-    <h2>Building Africa's Digital Future</h2>
-    <p>Prince Dev Labs Limited builds scalable technology products solving real problems across African markets.</p>
-    <a href="contact.html" class="btn">Get In Touch</a>
-</div>
+<section class="hero">
+    <div class="container">
+        <h2>App Documentation & Support</h2>
 
-<div class="products">
+        <p>
+            Access official privacy policies, terms of service,
+            account deletion instructions and other support
+            documentation for applications supported by
+            Prince Dev Labs Limited.
+        </p>
 
-    <div class="card">
-        <h3>🚗 CarPlaza</h3>
-        <p>Nigeria's trusted vehicle marketplace. Buy and sell verified cars and parts with ease. Available on Android.</p>
-        <span class="badge live">● Live on Play Store</span>
-        <br>
-        <a href="carplaza-privacy.html" class="card-link">Privacy Policy →</a>
+        <div class="hero-actions">
+            <a class="btn btn-primary"
+               href="#documents">
+                Browse Documents
+            </a>
+
+            <a class="btn btn-secondary"
+               href="https://princedevlabs.online">
+                Visit Company Website
+            </a>
+        </div>
+    </div>
+</section>
+
+<main class="container" id="documents">
+
+    <div class="section-heading">
+        <h2>Application Documents</h2>
+        <p>
+            Select an application to access its available
+            legal and support documents.
+        </p>
     </div>
 
-    <div class="card">
-        <h3>🏠 Propsure</h3>
-        <p>Verified property rental marketplace for Abuja, FCT. Connect with verified landlords and agents.</p>
-        <span class="badge soon">● Launching Soon</span>
-        <br>
-        <a href="propsure-privacy.html" class="card-link">Privacy Policy →</a><br>
-        <a href="propsure-account-deletion.html" class="card-link">Delete Account →</a>
-    </div>
+    <h3 class="group-title">Company-owned products</h3>
 
-    <div class="card">
-        <h3>✅ LeadVerify Africa</h3>
-        <p>Phone number verification and lead quality assurance for Nigerian businesses and marketplaces.</p>
-        <span class="badge soon">● Coming Soon</span>
-    </div>
+    <div class="app-grid">
 
-</div>
+        <article class="app-card">
+            <span class="ownership">Company-owned product</span>
+            <h3>Goldwise</h3>
+            <p>Official legal and support documentation for Goldwise.</p>
 
-<div class="legal-links">
-    <h3>📄 Legal Documents</h3>
+            <div class="document-links">
+                <a href="goldwise-privacy.html">Privacy Policy</a>
+                <a href="goldwise-terms.html">Terms of Use</a>
+                <a href="goldwise-account-deletion.html">Account Deletion</a>
+                <a href="goldwise-risk-disclosure.html">Risk Disclosure</a>
+            </div>
+        </article>
 
-    <div class="legal-grid">
+        <article class="app-card">
+            <span class="ownership">Company-owned product</span>
+            <h3>MediaNest</h3>
+            <p>Official legal documentation for MediaNest.</p>
 
-        <a href="carplaza-privacy.html" class="legal-card">
-            <div class="lc-title">CarPlaza</div>
-            Privacy Policy
-        </a>
-
-        <a href="carplaza-terms.html" class="legal-card">
-            <div class="lc-title">CarPlaza</div>
-            Terms of Use
-        </a>
-
-        <a href="propsure-privacy.html" class="legal-card">
-            <div class="lc-title">Propsure</div>
-            Privacy Policy
-        </a>
-
-        <a href="propsure-terms.html" class="legal-card">
-            <div class="lc-title">Propsure</div>
-            Terms of Use
-        </a>
-
-        <a href="propsure-account-deletion.html" class="legal-card">
-            <div class="lc-title">Propsure</div>
-            Account Deletion
-        </a>
-
-        <a href="contact.html" class="legal-card">
-            <div class="lc-title">Support</div>
-            Contact Us
-        </a>
+            <div class="document-links">
+                <a href="medianest-privacy.html">Privacy Policy</a>
+                <a href="medianest-terms.html">Terms of Service</a>
+            </div>
+        </article>
 
     </div>
-</div>
+
+    <h3 class="group-title">Client projects</h3>
+
+    <div class="app-grid">
+
+        <article class="app-card">
+            <span class="ownership">Client project</span>
+            <h3>CarPlaza</h3>
+            <p>Legal documentation for the CarPlaza automotive marketplace.</p>
+
+            <div class="document-links">
+                <a href="carplaza-privacy.html">Privacy Policy</a>
+                <a href="carplaza-terms.html">Terms of Use</a>
+            </div>
+        </article>
+
+        <article class="app-card">
+            <span class="ownership">Client project</span>
+            <h3>Propsure</h3>
+            <p>Legal and account management documentation for Propsure.</p>
+
+            <div class="document-links">
+                <a href="propsure-privacy.html">Privacy Policy</a>
+                <a href="propsure-terms.html">Terms of Use</a>
+                <a href="propsure-account-deletion.html">Account Deletion</a>
+            </div>
+        </article>
+
+        <article class="app-card">
+            <span class="ownership">Client project</span>
+            <h3>VeriThesis</h3>
+            <p>Official legal and account management documentation.</p>
+
+            <div class="document-links">
+                <a href="verithesis-privacy.html">Privacy Policy</a>
+                <a href="verithesis-terms.html">Terms of Service</a>
+                <a href="verithesis-delete-account.html">Account Deletion</a>
+            </div>
+        </article>
+
+    </div>
+
+    <section class="support-section">
+        <h2>Need assistance?</h2>
+
+        <p>
+            For questions about documentation, privacy,
+            account deletion or company services, contact
+            Prince Dev Labs Limited.
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:hello@princedevlabs.online">
+                hello@princedevlabs.online
+            </a>
+        </p>
+
+        <p>
+            Company website:
+            <a href="https://princedevlabs.online">
+                princedevlabs.online
+            </a>
+        </p>
+
+        <p>
+            <a href="contact.html">Additional contact information →</a>
+        </p>
+    </section>
+
+</main>
 
 <footer>
-    <p>© 2026 Prince Dev Labs Limited. All rights reserved. Abuja, FCT, Nigeria.</p>
-
-    <p style="margin-top:10px;">
-        <a href="carplaza-privacy.html">CarPlaza Privacy</a>
-        <a href="carplaza-terms.html">CarPlaza Terms</a>
-        <a href="propsure-privacy.html">Propsure Privacy</a>
-        <a href="propsure-account-deletion.html">Delete Propsure Account</a>
-        <a href="contact.html">Contact</a>
+    <p>
+        © 2026 Prince Dev Labs Limited. All rights reserved.
     </p>
 
-    <p style="margin-top:10px;">support@princedevlabs.com</p>
-    <p class="rc">RC: Prince Dev Labs Limited — Registered in Nigeria</p>
+    <p>
+        Abuja, Federal Capital Territory, Nigeria.
+    </p>
+
+    <p>
+        <a href="https://princedevlabs.online">
+            Official Website
+        </a>
+        |
+        <a href="mailto:hello@princedevlabs.online">
+            Contact Support
+        </a>
+    </p>
 </footer>
 
 </body>
